@@ -1,12 +1,6 @@
 <h1 align="center">Hi, I'm Chao Wei (魏超) 👋</h1>
 <p align="center">Economics PhD student @ University of Oklahoma · Former DBA · Python & LLM learner</p>
 
-### 🔬 Research Interests
-
-- Digital inclusive finance
-- Agricultural supply chains & rural finance
-- Empirical economics
-
 ### 🚀 Projects
 
 | Project | Description | Stack |
