@@ -1,25 +1,42 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Chao Wei (魏超) 👋</h1>
+<p align="center">Economics PhD student @ University of Oklahoma · Former DBA · Python & LLM learner</p>
 
-这里是魏超
-<img align="right" src="https://github-stats-extended.vercel.app/api?username=chao1998&show_icons=true&theme=algolia" alt="chao1998's github stats" />
-- 🌱 I’m currently learning some Library on Python and LLM !
-  - [![Datawhale Base LLM](https://img.shields.io/badge/-Base_LLM-0052D9?style=flat-square&logo=github&logoColor=fff)](https://github.com/datawhalechina/base-llm)  
-  - [![Python](https://img.shields.io/badge/-Python-FFBB00?style=flat-square&logo=Python&logoColor=fff)](https://www.python.org/)
-    - [![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=fff)](https://pandas.pydata.org/)
-    - [![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=fff)](https://numpy.org/)
-    - [![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557c?style=flat-square&logo=python&logoColor=fff)](https://matplotlib.org/)
-    - [![Plotly](https://img.shields.io/badge/-Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=fff)](https://plotly.com/python/)
-<!--
-**chao1998/chao1998** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🔬 Research Interests
 
-Here are some ideas to get you started:
+- Digital inclusive finance
+- Agricultural supply chains & rural finance
+- Empirical economics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [HKU Web3.0 Quant Competition](https://github.com/chao1998/Competition_Code/tree/main/HKU_Web3.0) | Crypto return prediction with multi-timeframe factors and XGBoost | Python · pandas · XGBoost |
+| [Stock Data Visualization](https://github.com/chao1998/Competition_Code/tree/main/Coursera_PY0220EN) | IBM PY0220EN: TSLA & GME price and revenue dashboards | yfinance · BeautifulSoup · Plotly |
+
+### 🛠 Tech Stack
+
+[![Python](https://img.shields.io/badge/-Python-FFBB00?style=flat-square&logo=Python&logoColor=fff)](https://www.python.org/)
+[![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=fff)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=fff)](https://numpy.org/)
+[![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557c?style=flat-square&logo=python&logoColor=fff)](https://matplotlib.org/)
+[![Plotly](https://img.shields.io/badge/-Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=fff)](https://plotly.com/python/)
+[![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=fff)](https://scikit-learn.org/)
+[![XGBoost](https://img.shields.io/badge/-XGBoost-189FDD?style=flat-square)](https://xgboost.readthedocs.io/)
+[![SQL](https://img.shields.io/badge/-SQL-336791?style=flat-square)](https://en.wikipedia.org/wiki/SQL)
+[![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=fff)](https://jupyter.org/)
+
+### 🌱 Currently Learning
+
+[![Datawhale Base LLM](https://img.shields.io/badge/-Base_LLM-0052D9?style=flat-square&logo=github&logoColor=fff)](https://github.com/datawhalechina/base-llm)
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=chao1998&show_icons=true&theme=algolia" alt="chao1998's GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=chao1998&layout=compact&theme=algolia" alt="chao1998's top languages" />
+</p>
+
+### 📫 Links
+
+- 🌐 Personal site: [sites.google.com/view/eric-chaowei](https://sites.google.com/view/eric-chaowei)
