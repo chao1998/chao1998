@@ -30,8 +30,9 @@
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=chao1998&show_icons=true&theme=algolia" alt="chao1998's GitHub stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=chao1998&layout=compact&theme=algolia" alt="chao1998's top languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=chao1998&theme=algolia" alt="chao1998's top languages" />
 </p>
+
 
 ### 📫 Links
 
