@@ -17,7 +17,7 @@
 [![Plotly](https://img.shields.io/badge/-Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=fff)](https://plotly.com/python/)
 [![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=fff)](https://scikit-learn.org/)
 [![XGBoost](https://img.shields.io/badge/-XGBoost-189FDD?style=flat-square)](https://xgboost.readthedocs.io/)
-[![SQL](https://img.shields.io/badge/-SQL-336791?style=flat-square)](https://github.com/topics/sql)
+![SQL](https://img.shields.io/badge/-SQL-336791?style=flat-square)
 [![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=fff)](https://jupyter.org/)
 
 ### 🌱 Currently Learning
