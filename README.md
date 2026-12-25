@@ -24,7 +24,7 @@
 
 [![Datawhale Base LLM](https://img.shields.io/badge/-Base_LLM-0052D9?style=flat-square&logo=github&logoColor=fff)](https://github.com/datawhalechina/base-llm)
 [![QuantEcon](https://img.shields.io/badge/-QuantEcon-283039?style=flat-square&logo=github&logoColor=fff)](https://github.com/QuantEcon)
-[![Introduction-to-Quantitative-Finance](https://img.shields.io/badge/-Introduction--to--Quantitative--Finance-181717?style=flat-square&logo=github&logoColor=fff)](https://github.com/Barca0412/Introduction-to-Quantitative-Finance)
+[![Introduction-to-Quantitative-Finance](https://img.shields.io/badge/-Intro_to_Quant_Finance-181717?style=flat-square&logo=github&logoColor=fff)](https://github.com/Barca0412/Introduction-to-Quantitative-Finance)
 
 ### 📊 GitHub Stats
 
