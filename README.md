@@ -23,6 +23,7 @@
 ### 🌱 Currently Learning
 
 [![Datawhale Base LLM](https://img.shields.io/badge/-Base_LLM-0052D9?style=flat-square&logo=github&logoColor=fff)](https://github.com/datawhalechina/base-llm)
+[![QuantEcon](https://img.shields.io/badge/-QuantEcon-0072BC?style=flat-square)](https://quantecon.org/lectures/)
 
 ### 📊 GitHub Stats
 
