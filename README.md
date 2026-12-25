@@ -17,14 +17,13 @@
 [![Plotly](https://img.shields.io/badge/-Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=fff)](https://plotly.com/python/)
 [![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=fff)](https://scikit-learn.org/)
 [![XGBoost](https://img.shields.io/badge/-XGBoost-189FDD?style=flat-square)](https://xgboost.readthedocs.io/)
-![SQL](https://img.shields.io/badge/-SQL-336791?style=flat-square)
-[![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=fff)](https://jupyter.org/)
+[![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=fff)](https://github.com/mysql/mysql-server)[![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=fff)](https://jupyter.org/)
 
 ### 🌱 Currently Learning
 
 [![Datawhale Base LLM](https://img.shields.io/badge/-Base_LLM-0052D9?style=flat-square&logo=github&logoColor=fff)](https://github.com/datawhalechina/base-llm)
 [![QuantEcon](https://img.shields.io/badge/-QuantEcon-283039?style=flat-square&logo=github&logoColor=fff)](https://github.com/QuantEcon)
-
+[![Introduction-to-Quantitative-Finance](https://img.shields.io/badge/-Introduction--to--Quantitative--Finance-181717?style=flat-square&logo=github&logoColor=fff)](https://github.com/Barca0412/Introduction-to-Quantitative-Finance)
 
 ### 📊 GitHub Stats
 
